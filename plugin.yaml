@@ -1,0 +1,6 @@
+name: primalabs
+kind: model-provider
+version: 1.0.0
+description: PrimaLabs
+author: PrimaLabs
+requires_hermes: ">=1.0.6"
